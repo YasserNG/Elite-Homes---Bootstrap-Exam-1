@@ -1,0 +1,120 @@
+@media(min-width:992px) {
+    #main-navbar .mega-menu {
+        position: fixed;
+        top: 80px;
+        left: 15%;
+        width: 80%;
+        margin: 0;
+    }
+}
+
+@media(max-width:991px) {
+    #main-navbar .mega-menu {
+        width: 100%;
+        min-width: 0;
+        padding: 16px;
+        margin-top: 10px;
+        box-shadow: none;
+        max-height: 60vh;
+    }
+}
+
+/* header */
+
+@media(max-width:992px) {
+    .hero-heading h1 {
+        font-size: 48px;
+        line-height: 60px;
+        margin-bottom: 20px;
+    }
+
+    .hero-heading p {
+        font-size: 20px;
+        line-height: 33px;
+    }
+
+    .hero-stats h3 {
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+    .hero-stats p {
+        font-size: 14px;
+        font-weight: 500;
+    }
+}
+
+@media(max-width:992px) {
+    #main-navbar .nav-link::before {
+        display: none;
+    }
+
+    #main-navbar .nav-link {
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    #main-navbar .nav-link:hover {
+        background-color: rgba(230, 230, 250, 0.6);
+        border-radius: 5px;
+    }
+}
+
+/* testimonial */
+
+@media(max-width:768px) {
+    .testimonials-carousel .testimonial-card {
+        width: 85%;
+    }
+}
+
+/* services */
+
+@media(max-width:768px) {
+
+    .selling-image .service-success,
+    .investment-image .service-success {
+        right: 0;
+    }
+}
+
+/* h2 */
+
+@media(max-width:991px) {
+    h2:not(#footer h2) {
+        font-size: 36px;
+    }
+}
+
+@media(max-width:767px) {
+    h2:not(#footer h2) {
+        font-size: 30px;
+    }
+}
+
+/* prop price */
+
+@media(max-width:767px) {
+    .property-price {
+        font-size: 20px;
+    }
+}
+
+/* stars */
+
+@media(max-width:320px) {
+    .testimonial-stars {
+        font-size: 15px;
+    }
+}
+
+/* testimonial client */
+
+@media(max-width:767px) {
+    .testimonial-client {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+}
